@@ -1,0 +1,8 @@
+# Ignore the "target" folder in the root directory
+/target/
+
+#Ignore all target directories in any subfolder
+**/target/
+
+#Ignore everything inside target
+target/*
